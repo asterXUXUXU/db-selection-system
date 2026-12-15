@@ -46,6 +46,7 @@ db-selection-system/
 │   ├── 00-test-fixture.sql    # 测试夹具（9001—9006）
 │   ├── 01-schema.sql          # 11 张表 DDL
 │   ├── 02-seed.sql            # 批量造数（≥20 万选课，含自检）
+│   ├── 03-index.sql           # 索引（已建 idx_enrollment_status_score）
 │   └── 04-procedures.sql      # sp_enroll / sp_drop / sp_waitlist / v_hot_courses
 └── evidence/
     ├── explain/
