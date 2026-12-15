@@ -43,7 +43,10 @@ db-selection-system/
 │   ├── 08-实验日志.md
 │   ├── 09-失败集.md
 ├── sql/
-│   └── 01-schema.sql
+│   ├── 00-test-fixture.sql    # 测试夹具（9001—9006）
+│   ├── 01-schema.sql          # 11 张表 DDL
+│   ├── 02-seed.sql            # 批量造数（≥20 万选课，含自检）
+│   └── 04-procedures.sql      # sp_enroll / sp_drop / sp_waitlist / v_hot_courses
 └── evidence/
     ├── explain/
     ├── concurrency/
