@@ -38,7 +38,7 @@ db-selection-system/
 ├── README.md
 ├── docs/
 │   ├── 01-需求规格与ER图.md
-│   ├── 01-er-diagram.png
+│   ├── 01-er-diagram.png       # 本人手绘 E-R 图（原图）
 │   ├── 02-关系模式与规范化.md
 │   ├── 08-实验日志.md
 │   ├── 09-失败集.md
