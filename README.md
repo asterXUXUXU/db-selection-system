@@ -21,7 +21,7 @@ db-selection-system/
 │   ├── 01-er-diagram.png       # 手绘 E-R 图
 │   ├── 02-关系模式与规范化.md
 │   ├── 08-实验日志.md
-│   ├── 09-失败集.md
+│   └── 09-失败集.md
 ├── sql/
 │   ├── 00-test-fixture.sql    # 测试夹具（课程 9001—9006、学生 0000000001—0000000005）
 │   ├── 01-schema.sql          # 11 张表 DDL 与约束
