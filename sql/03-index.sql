@@ -22,7 +22,7 @@
 USE course_selection;
 SET NAMES utf8mb4;
 
--- ---------- 索引：enrollment(status, score) ----------
+-- ---------- 索引对比实验：enrollment(status, score) ----------
 SET @idx_exists := (
   SELECT COUNT(*) FROM information_schema.STATISTICS
   WHERE TABLE_SCHEMA = DATABASE()
